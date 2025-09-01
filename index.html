@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="shortcut icon" href="images/2899445.png" type="image/x-icon">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!-------------------------BOOTSTRAP------------------------->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-------------------------STYLE------------------------->
+    <link rel="stylesheet" href="CSS/style.css">
+    <!-------------------------FONTS------------------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet"></head>
+<body>
+    
+<div class="title">
+    <h1 class="display-4">Bookmarker</h1>
+</div>
+<div class="input mx-4">
+    <h2>
+        <i class="fa-solid fa-bookmark"></i>
+        <span>Bookmark your favorite sites</span>
+        <i class="fa-solid fa-bookmark"></i>
+    </h2>
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label fw-bold"><i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+        <input type="email" class="form-control" id="inputName" aria-describedby="emailHelp" placeholder="Bookmark Name" oninput="varification(this)">
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label fw-bold"><i class="fa-solid fa-link"></i> Site URL</label>
+        <input type="email" class="form-control" id="inputURL" aria-describedby="emailHelp" placeholder="Website URL" oninput="varification(this)">
+    </div>
+    <div class="submit-btn">
+        <button type="submit" class="btn text-white px-5 " onclick="ADDWebsite()">Submit</button>
+    </div>
+</div>
+<div class="mx-4 bg-white" id="container">
+</div>
+
+
+    <script src="JS/index.js"></script>
+</body>
+</html>

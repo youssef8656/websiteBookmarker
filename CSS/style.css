@@ -1,0 +1,56 @@
+body{
+    background-color: #f7ECDE;
+    margin: 0;
+    font-family: "PT Sans Caption" , sans-serif;
+}
+.title{
+    text-align: center;
+    margin-top: 50px;
+    font-family: Pacifico, cursive;
+    h1{
+        margin: 0 auto;
+        width: fit-content;
+        transition: all 1s;
+        position: relative;
+    }
+    h1::after{
+        content: "";
+        background-color: #d7a24c;
+        width: 100%;
+        height: 40%;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+        transition: all 0.3s;
+    }
+    h1:hover::after{
+        height: 70%;
+    }
+}
+.input{
+    border-bottom: dotted;
+    border-top: dotted;
+    margin: 50px 20px;
+    padding: 20px;
+    h2{
+        text-align: center;
+        background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+        background-clip: text;
+        color: transparent;
+        font-family: "Righteous", sans-serif;
+    }
+    .submit-btn{
+        text-align: center;
+        .btn{
+            background-color: #d1512d;
+        }
+        .btn:hover{
+            background-color: #b3482b;
+        }
+    }
+}
+.form-control:focus {
+        border-color: #d99c39;
+        box-shadow: 0 0 0 .25rem #d99c396a;
+}
